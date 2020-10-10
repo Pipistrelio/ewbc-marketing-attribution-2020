@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# Virtual environment
+venv/
+.env/
+
+# Airflow
+airflow/logs/
+airflow/unittests.cfg
+*.pid
+
+# Databases and temp
+*.db
+*.sqlite
+out/
+tmp/
+
+# OS junk
+.DS_Store
+Thumbs.db
